@@ -1,18 +1,21 @@
 {
-  "name": "baileys",
+  "name": "fantastix-bail",
   "type": "module",
-  "version": "7.0.0",
-  "description": "A WebSockets library for interacting with WhatsApp Web",
+  "version": "1.0.0",
+  "description": "Fantastix Bail - Next Generation WhatsApp Multi Device Library",
   "keywords": [
     "whatsapp",
-    "automation"
+    "baileys",
+    "fantastix",
+    "multi-device",
+    "whatsapp-web"
   ],
-  "homepage": "https://github.com/WhiskeySockets/Baileys/",
+  "homepage": "https://github.com/yanzxshopee-netizen/Fantastix",
   "repository": {
-    "url": "git@github.com:WhiskeySockets/Baileys.git"
+    "url": "git+https://github.com/yanzxshopee-netizen/Fantastix.git"
   },
   "license": "MIT",
-  "author": "Rajeh Taher",
+  "author": "YANZX",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
@@ -73,7 +76,6 @@
     "jiti": "^2.4.2",
     "json": "^11.0.0",
     "link-preview-js": "^3.0.0",
-    "lru-cache": "^11.1.0",
     "open": "^8.4.2",
     "pino-pretty": "^13.1.1",
     "prettier": "^3.5.3",
@@ -137,3 +139,4 @@
     "node": ">=20.0.0"
   }
 }
+
