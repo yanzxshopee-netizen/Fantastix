@@ -1,5 +1,5 @@
 
-module.exports = function showBanner() {
+export default function showBanner() {
   console.clear();
 
   const cyan = "\x1b[38;5;51m";
